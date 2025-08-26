@@ -1,0 +1,32 @@
+body {
+  background-color: #000;   /* الخلفية سودة */
+  font-family: Arial, Tahoma, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 40px 20px;
+  color: #fff;  /* النص أبيض */
+}
+
+h1 {
+  color: #00ace6;   /* لون العنوان أزرق فاتح */
+  margin-bottom: 10px;
+}
+
+p {
+  color: #ccc;   /* النص رمادي فاتح */
+  font-size: 18px;
+}
+button {
+  background-color: #00ace6;   /* أزرق فاتح */
+  color: #fff;                 /* نص أبيض */
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #008bb5;   /* لون أغمق لما الماوس يقف عليه */
+}

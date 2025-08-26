@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>📽️ الفيديو</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    video {
+      width: 30%;   /* صغرنا الحجم */
+      max-width: 350px;
+      border: 2px solid white;
+      border-radius: 8px;
+    }
+    a {
+      margin-top: 12px;
+      color: #00bcd4;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    a:hover {
+      text-decoration: underline;
+      color: #0097a7;
+    }
+  </style>
+</head>
+<body>
+  <!-- الفيديو بحجم أصغر -->
+  <video autoplay controls>
+    <source src="video.mp4" type="video/mp4">
+    متصفحك لا يدعم تشغيل الفيديو.
+  </video>
+
+  <!-- كلمة العودة -->
+  <a href="index.html">⬅️ العودة للصفحة الرئيسية</a>
+</body>
+</html>
